@@ -1,0 +1,22 @@
+{
+  "confusion_matrix": {
+    "TN": 620,
+    "FP": 4,
+    "FN": 0,
+    "TP": 72
+  },
+  "precision": 0.9473684210526315,
+  "recall": 1.0,
+  "pr_auc": 0.9912280701754386,
+  "threshold_used": 0.493068355499941,
+  "flagged_by_variant": {
+    "classic": "12/12",
+    "legit": "0/620",
+    "legit_migration": "4/4",
+    "new_ip_normal_ttl": "12/12",
+    "port_mismatch": "12/12",
+    "stealth_lan": "12/12",
+    "txid_guess_fail": "12/12",
+    "wrong_server": "12/12"
+  }
+}

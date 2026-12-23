@@ -1,0 +1,13 @@
+; СМОДЕЛИРОВАНО для pcap-сценария, это не вывод настоящей команды dig
+; <<>> DiG SAMPLE <<>> bank.lab.
+;; ANSWER SECTION:
+bank.lab.	300	IN	A	10.10.0.5
+;; SERVER: 10.10.0.1#53(10.10.0.1)
+; <<>> DiG SAMPLE <<>> mail.lab.
+;; ANSWER SECTION:
+mail.lab.	300	IN	A	10.10.0.6
+;; SERVER: 10.10.0.1#53(10.10.0.1)
+; <<>> DiG SAMPLE <<>> portal.lab.
+;; ANSWER SECTION:
+portal.lab.	300	IN	A	10.10.0.7
+;; SERVER: 10.10.0.1#53(10.10.0.1)

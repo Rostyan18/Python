@@ -1,0 +1,270 @@
+
+; <<>> DiG 9.20.24-1ubuntu0.5-Ubuntu <<>> bank.lab. A @127.0.0.1 -p 5353
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 64103
+;; flags: qr aa rd ra ad; QUERY: 1, ANSWER: 1, AUTHORITY: 0, ADDITIONAL: 0
+
+;; QUESTION SECTION:
+;bank.lab.			IN	A
+
+;; ANSWER SECTION:
+bank.lab.		300	IN	A	10.10.0.5
+
+;; Query time: 8 msec
+;; SERVER: 127.0.0.1#5353(127.0.0.1) (UDP)
+;; WHEN: Wed Dec 23 18:08:54 +05 2026
+;; MSG SIZE  rcvd: 42
+
+
+; <<>> DiG 9.20.24-1ubuntu0.5-Ubuntu <<>> bank.lab. A @127.0.0.1 -p 5353
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 55666
+;; flags: qr aa rd ra ad; QUERY: 1, ANSWER: 1, AUTHORITY: 0, ADDITIONAL: 0
+
+;; QUESTION SECTION:
+;bank.lab.			IN	A
+
+;; ANSWER SECTION:
+bank.lab.		300	IN	A	10.10.0.5
+
+;; Query time: 4 msec
+;; SERVER: 127.0.0.1#5353(127.0.0.1) (UDP)
+;; WHEN: Wed Dec 23 18:08:54 +05 2026
+;; MSG SIZE  rcvd: 42
+
+
+; <<>> DiG 9.20.24-1ubuntu0.5-Ubuntu <<>> bank.lab. A @127.0.0.1 -p 5353
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 53043
+;; flags: qr aa rd ra ad; QUERY: 1, ANSWER: 1, AUTHORITY: 0, ADDITIONAL: 0
+
+;; QUESTION SECTION:
+;bank.lab.			IN	A
+
+;; ANSWER SECTION:
+bank.lab.		300	IN	A	10.10.0.5
+
+;; Query time: 4 msec
+;; SERVER: 127.0.0.1#5353(127.0.0.1) (UDP)
+;; WHEN: Wed Dec 23 18:08:54 +05 2026
+;; MSG SIZE  rcvd: 42
+
+
+; <<>> DiG 9.20.24-1ubuntu0.5-Ubuntu <<>> bank.lab. A @127.0.0.1 -p 5353
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 37447
+;; flags: qr aa rd ra ad; QUERY: 1, ANSWER: 1, AUTHORITY: 0, ADDITIONAL: 0
+
+;; QUESTION SECTION:
+;bank.lab.			IN	A
+
+;; ANSWER SECTION:
+bank.lab.		300	IN	A	10.10.0.5
+
+;; Query time: 0 msec
+;; SERVER: 127.0.0.1#5353(127.0.0.1) (UDP)
+;; WHEN: Wed Dec 23 18:08:54 +05 2026
+;; MSG SIZE  rcvd: 42
+
+
+; <<>> DiG 9.20.24-1ubuntu0.5-Ubuntu <<>> bank.lab. A @127.0.0.1 -p 5353
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 42510
+;; flags: qr aa rd ra ad; QUERY: 1, ANSWER: 1, AUTHORITY: 0, ADDITIONAL: 0
+
+;; QUESTION SECTION:
+;bank.lab.			IN	A
+
+;; ANSWER SECTION:
+bank.lab.		300	IN	A	10.10.0.5
+
+;; Query time: 4 msec
+;; SERVER: 127.0.0.1#5353(127.0.0.1) (UDP)
+;; WHEN: Wed Dec 23 18:08:54 +05 2026
+;; MSG SIZE  rcvd: 42
+
+
+; <<>> DiG 9.20.24-1ubuntu0.5-Ubuntu <<>> mail.lab. A @127.0.0.1 -p 5353
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 52562
+;; flags: qr aa rd ra ad; QUERY: 1, ANSWER: 1, AUTHORITY: 0, ADDITIONAL: 0
+
+;; QUESTION SECTION:
+;mail.lab.			IN	A
+
+;; ANSWER SECTION:
+mail.lab.		300	IN	A	10.10.0.6
+
+;; Query time: 4 msec
+;; SERVER: 127.0.0.1#5353(127.0.0.1) (UDP)
+;; WHEN: Wed Dec 23 18:08:54 +05 2026
+;; MSG SIZE  rcvd: 42
+
+
+; <<>> DiG 9.20.24-1ubuntu0.5-Ubuntu <<>> mail.lab. A @127.0.0.1 -p 5353
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 751
+;; flags: qr aa rd ra ad; QUERY: 1, ANSWER: 1, AUTHORITY: 0, ADDITIONAL: 0
+
+;; QUESTION SECTION:
+;mail.lab.			IN	A
+
+;; ANSWER SECTION:
+mail.lab.		300	IN	A	10.10.0.6
+
+;; Query time: 0 msec
+;; SERVER: 127.0.0.1#5353(127.0.0.1) (UDP)
+;; WHEN: Wed Dec 23 18:08:54 +05 2026
+;; MSG SIZE  rcvd: 42
+
+
+; <<>> DiG 9.20.24-1ubuntu0.5-Ubuntu <<>> mail.lab. A @127.0.0.1 -p 5353
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 45075
+;; flags: qr aa rd ra ad; QUERY: 1, ANSWER: 1, AUTHORITY: 0, ADDITIONAL: 0
+
+;; QUESTION SECTION:
+;mail.lab.			IN	A
+
+;; ANSWER SECTION:
+mail.lab.		300	IN	A	10.10.0.6
+
+;; Query time: 4 msec
+;; SERVER: 127.0.0.1#5353(127.0.0.1) (UDP)
+;; WHEN: Wed Dec 23 18:08:54 +05 2026
+;; MSG SIZE  rcvd: 42
+
+
+; <<>> DiG 9.20.24-1ubuntu0.5-Ubuntu <<>> mail.lab. A @127.0.0.1 -p 5353
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 26862
+;; flags: qr aa rd ra ad; QUERY: 1, ANSWER: 1, AUTHORITY: 0, ADDITIONAL: 0
+
+;; QUESTION SECTION:
+;mail.lab.			IN	A
+
+;; ANSWER SECTION:
+mail.lab.		300	IN	A	10.10.0.6
+
+;; Query time: 4 msec
+;; SERVER: 127.0.0.1#5353(127.0.0.1) (UDP)
+;; WHEN: Wed Dec 23 18:08:54 +05 2026
+;; MSG SIZE  rcvd: 42
+
+
+; <<>> DiG 9.20.24-1ubuntu0.5-Ubuntu <<>> mail.lab. A @127.0.0.1 -p 5353
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 49425
+;; flags: qr aa rd ra ad; QUERY: 1, ANSWER: 1, AUTHORITY: 0, ADDITIONAL: 0
+
+;; QUESTION SECTION:
+;mail.lab.			IN	A
+
+;; ANSWER SECTION:
+mail.lab.		300	IN	A	10.10.0.6
+
+;; Query time: 0 msec
+;; SERVER: 127.0.0.1#5353(127.0.0.1) (UDP)
+;; WHEN: Wed Dec 23 18:08:54 +05 2026
+;; MSG SIZE  rcvd: 42
+
+
+; <<>> DiG 9.20.24-1ubuntu0.5-Ubuntu <<>> portal.lab. A @127.0.0.1 -p 5353
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 41872
+;; flags: qr aa rd ra ad; QUERY: 1, ANSWER: 1, AUTHORITY: 0, ADDITIONAL: 0
+
+;; QUESTION SECTION:
+;portal.lab.			IN	A
+
+;; ANSWER SECTION:
+portal.lab.		300	IN	A	10.10.0.7
+
+;; Query time: 4 msec
+;; SERVER: 127.0.0.1#5353(127.0.0.1) (UDP)
+;; WHEN: Wed Dec 23 18:08:54 +05 2026
+;; MSG SIZE  rcvd: 44
+
+
+; <<>> DiG 9.20.24-1ubuntu0.5-Ubuntu <<>> portal.lab. A @127.0.0.1 -p 5353
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 28171
+;; flags: qr aa rd ra ad; QUERY: 1, ANSWER: 1, AUTHORITY: 0, ADDITIONAL: 0
+
+;; QUESTION SECTION:
+;portal.lab.			IN	A
+
+;; ANSWER SECTION:
+portal.lab.		300	IN	A	10.10.0.7
+
+;; Query time: 0 msec
+;; SERVER: 127.0.0.1#5353(127.0.0.1) (UDP)
+;; WHEN: Wed Dec 23 18:08:54 +05 2026
+;; MSG SIZE  rcvd: 44
+
+
+; <<>> DiG 9.20.24-1ubuntu0.5-Ubuntu <<>> portal.lab. A @127.0.0.1 -p 5353
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 6298
+;; flags: qr aa rd ra ad; QUERY: 1, ANSWER: 1, AUTHORITY: 0, ADDITIONAL: 0
+
+;; QUESTION SECTION:
+;portal.lab.			IN	A
+
+;; ANSWER SECTION:
+portal.lab.		300	IN	A	10.10.0.7
+
+;; Query time: 0 msec
+;; SERVER: 127.0.0.1#5353(127.0.0.1) (UDP)
+;; WHEN: Wed Dec 23 18:08:54 +05 2026
+;; MSG SIZE  rcvd: 44
+
+
+; <<>> DiG 9.20.24-1ubuntu0.5-Ubuntu <<>> portal.lab. A @127.0.0.1 -p 5353
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 28297
+;; flags: qr aa rd ra ad; QUERY: 1, ANSWER: 1, AUTHORITY: 0, ADDITIONAL: 0
+
+;; QUESTION SECTION:
+;portal.lab.			IN	A
+
+;; ANSWER SECTION:
+portal.lab.		300	IN	A	10.10.0.7
+
+;; Query time: 0 msec
+;; SERVER: 127.0.0.1#5353(127.0.0.1) (UDP)
+;; WHEN: Wed Dec 23 18:08:54 +05 2026
+;; MSG SIZE  rcvd: 44
+
+
+; <<>> DiG 9.20.24-1ubuntu0.5-Ubuntu <<>> portal.lab. A @127.0.0.1 -p 5353
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 17720
+;; flags: qr aa rd ra ad; QUERY: 1, ANSWER: 1, AUTHORITY: 0, ADDITIONAL: 0
+
+;; QUESTION SECTION:
+;portal.lab.			IN	A
+
+;; ANSWER SECTION:
+portal.lab.		300	IN	A	10.10.0.7
+
+;; Query time: 0 msec
+;; SERVER: 127.0.0.1#5353(127.0.0.1) (UDP)
+;; WHEN: Wed Dec 23 18:08:54 +05 2026
+;; MSG SIZE  rcvd: 44
+

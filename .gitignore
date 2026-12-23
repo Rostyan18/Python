@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+out/
+logs_train/
+logs/*.json*
+!logs/baseline.json
+capture/*.pcap
+!capture/live.pcap
+capture/*.txt
+!capture/victim_dig_output.txt
