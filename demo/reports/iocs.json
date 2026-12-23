@@ -1,0 +1,76 @@
+[
+  {
+    "domain": "bank.lab.",
+    "expected_ip": "10.10.0.5",
+    "observed_suspect_ips": [
+      "10.10.1.5",
+      "192.168.1.66",
+      "198.51.100.23",
+      "6.6.6.6"
+    ],
+    "n_events": 21,
+    "max_posterior": 0.999999913759674,
+    "first_seen": 1700000314.4212248,
+    "last_seen": 1700001068.7890363,
+    "indicators_triggered": [
+      "port_mismatch",
+      "rapid_flip",
+      "suspicious_ip",
+      "ttl_anomaly",
+      "txid_mismatch",
+      "wrong_server"
+    ],
+    "suspect_response_servers": [
+      "203.0.113.66"
+    ]
+  },
+  {
+    "domain": "mail.lab.",
+    "expected_ip": "10.10.0.6",
+    "observed_suspect_ips": [
+      "192.168.1.66",
+      "198.51.100.23",
+      "6.6.6.6"
+    ],
+    "n_events": 29,
+    "max_posterior": 0.999999913759674,
+    "first_seen": 1700000316.844484,
+    "last_seen": 1700001065.4753,
+    "indicators_triggered": [
+      "port_mismatch",
+      "rapid_flip",
+      "suspicious_ip",
+      "ttl_anomaly",
+      "txid_mismatch",
+      "wrong_server"
+    ],
+    "suspect_response_servers": [
+      "203.0.113.66"
+    ]
+  },
+  {
+    "domain": "portal.lab.",
+    "expected_ip": "10.10.0.7",
+    "observed_suspect_ips": [
+      "10.10.1.7",
+      "192.168.1.66",
+      "198.51.100.23",
+      "6.6.6.6"
+    ],
+    "n_events": 26,
+    "max_posterior": 0.999999913759674,
+    "first_seen": 1700000315.709346,
+    "last_seen": 1700001070.961338,
+    "indicators_triggered": [
+      "port_mismatch",
+      "rapid_flip",
+      "suspicious_ip",
+      "ttl_anomaly",
+      "txid_mismatch",
+      "wrong_server"
+    ],
+    "suspect_response_servers": [
+      "203.0.113.66"
+    ]
+  }
+]

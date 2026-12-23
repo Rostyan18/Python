@@ -1,0 +1,53 @@
+[
+  {
+    "domain": "bank.lab.",
+    "expected_ip": "10.10.0.5",
+    "observed_suspect_ips": [
+      "6.6.6.6"
+    ],
+    "n_events": 20,
+    "max_posterior": 0.9999885132022888,
+    "first_seen": 1798031412.1644802,
+    "last_seen": 1798031446.9451826,
+    "indicators_triggered": [
+      "rapid_flip",
+      "suspicious_ip",
+      "ttl_anomaly"
+    ],
+    "suspect_response_servers": []
+  },
+  {
+    "domain": "mail.lab.",
+    "expected_ip": "10.10.0.6",
+    "observed_suspect_ips": [
+      "6.6.6.6"
+    ],
+    "n_events": 20,
+    "max_posterior": 0.9999885132022888,
+    "first_seen": 1798031410.6526296,
+    "last_seen": 1798031454.5006173,
+    "indicators_triggered": [
+      "rapid_flip",
+      "suspicious_ip",
+      "ttl_anomaly"
+    ],
+    "suspect_response_servers": []
+  },
+  {
+    "domain": "portal.lab.",
+    "expected_ip": "10.10.0.7",
+    "observed_suspect_ips": [
+      "6.6.6.6"
+    ],
+    "n_events": 20,
+    "max_posterior": 0.9999885132022888,
+    "first_seen": 1798031416.7008173,
+    "last_seen": 1798031452.9769983,
+    "indicators_triggered": [
+      "rapid_flip",
+      "suspicious_ip",
+      "ttl_anomaly"
+    ],
+    "suspect_response_servers": []
+  }
+]

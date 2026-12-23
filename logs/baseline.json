@@ -1,0 +1,47 @@
+{
+  "bank.lab.": {
+    "expected_ip": "10.10.0.5",
+    "expected_ips": [
+      "10.10.0.5"
+    ],
+    "expected_server_ip": "127.0.0.1",
+    "ttl_mean": 300.0,
+    "ttl_values": [
+      300,
+      300,
+      300,
+      300,
+      300
+    ]
+  },
+  "mail.lab.": {
+    "expected_ip": "10.10.0.6",
+    "expected_ips": [
+      "10.10.0.6"
+    ],
+    "expected_server_ip": "127.0.0.1",
+    "ttl_mean": 300.0,
+    "ttl_values": [
+      300,
+      300,
+      300,
+      300,
+      300
+    ]
+  },
+  "portal.lab.": {
+    "expected_ip": "10.10.0.7",
+    "expected_ips": [
+      "10.10.0.7"
+    ],
+    "expected_server_ip": "127.0.0.1",
+    "ttl_mean": 300.0,
+    "ttl_values": [
+      300,
+      300,
+      300,
+      300,
+      300
+    ]
+  }
+}
