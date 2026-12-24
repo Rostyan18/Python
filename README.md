@@ -97,4 +97,4 @@ python -m unittest discover -s tests -p test_thresholds.py -v
 ## Участники
 
 - [keienx](https://github.com/keienx) — исходная реализация детектора и демонстрационного стенда.
-- [Rostyan18](https://github.com/Rostyan18) — постановка задачи по анализу ошибок. Скрипт сравнения порогов, тесты и документация 
+- [Rostyan18](https://github.com/Rostyan18) — постановка задачи по анализу ошибок детектора.
