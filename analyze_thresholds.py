@@ -33,10 +33,12 @@ def probability(value):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--reports", type=Path, default=Path("demo/reports"),
+                        help="Каталог с отчётами. По умолчанию demo/reports.")
     parser.add_argument("--thresholds", nargs="+", type=probability,
                         help="Пороги от 0 до 1. По умолчанию используется порог из metrics.json.")
     args = parser.parse_args()
-    reports = Path("demo/reports")
+    reports = args.reports
     events = load_events(reports / "events_scored.csv")
     thresholds = args.thresholds
     if thresholds is None:
