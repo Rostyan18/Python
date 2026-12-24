@@ -14,11 +14,14 @@ def load_events(path):
 
 def evaluate(events, threshold):
     counts = Counter()
+    errors = Counter()
     for event in events:
         actual = int(event["label"])
         predicted = int(float(event["posterior"]) >= threshold)
         counts[actual, predicted] += 1
-    return counts
+        if actual != predicted:
+            errors[actual, event["variant"]] += 1
+    return counts, errors
 
 
 def probability(value):
@@ -42,8 +45,11 @@ def main():
 
     print("Порог | Верные обычные | Ложные тревоги | Пропуски | Найденные подмены")
     for threshold in thresholds:
-        counts = evaluate(events, threshold)
+        counts, errors = evaluate(events, threshold)
         print(f"{threshold} | {counts[0, 0]} | {counts[0, 1]} | {counts[1, 0]} | {counts[1, 1]}")
+        for (actual, variant), count in sorted(errors.items()):
+            kind = "Ложные тревоги" if actual == 0 else "Пропуски"
+            print(f"  {kind} — {variant}: {count}")
 
 
 if __name__ == "__main__":
