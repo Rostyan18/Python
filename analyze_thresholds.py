@@ -1,5 +1,6 @@
 """Сравнение порогов детектора на размеченных событиях DNS."""
 
+import argparse
 import csv
 import json
 from collections import Counter
@@ -20,15 +21,29 @@ def evaluate(events, threshold):
     return counts
 
 
+def probability(value):
+    number = float(value)
+    if not 0 <= number <= 1:
+        raise ValueError("Ожидается число от 0 до 1")
+    return number
+
+
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--thresholds", nargs="+", type=probability,
+                        help="Пороги от 0 до 1. По умолчанию используется порог из metrics.json.")
+    args = parser.parse_args()
     reports = Path("demo/reports")
     events = load_events(reports / "events_scored.csv")
-    metrics = json.loads((reports / "metrics.json").read_text(encoding="utf-8"))
-    threshold = metrics["threshold_used"]
-    counts = evaluate(events, threshold)
-    print(f"Порог: {threshold:.6g}")
-    print(f"Обычные ответы: {counts[0, 0]}, ложные тревоги: {counts[0, 1]}")
-    print(f"Пропуски: {counts[1, 0]}, обнаруженные подмены: {counts[1, 1]}")
+    thresholds = args.thresholds
+    if thresholds is None:
+        metrics = json.loads((reports / "metrics.json").read_text(encoding="utf-8"))
+        thresholds = [probability(metrics["threshold_used"])]
+
+    print("Порог | Верные обычные | Ложные тревоги | Пропуски | Найденные подмены")
+    for threshold in thresholds:
+        counts = evaluate(events, threshold)
+        print(f"{threshold} | {counts[0, 0]} | {counts[0, 1]} | {counts[1, 0]} | {counts[1, 1]}")
 
 
 if __name__ == "__main__":
