@@ -32,6 +32,24 @@ class LabTest(unittest.TestCase):
     def test_lan_attacker_is_unexpected(self):
         self.assertTrue(detector.extract_features([ev("192.168.1.66")], BASE).suspicious_ip[0])
 
+    def test_unexpected_address_with_matching_server_and_txid(self):
+        event = ev("6.6.6.6")
+        event["answers"][0]["ttl"] = 86400
+        row = detector.extract_features([event], BASE).iloc[0]
+        self.assertFalse(row.wrong_server)
+        self.assertFalse(row.txid_mismatch)
+        self.assertTrue(row.suspicious_ip)
+        self.assertTrue(row.ttl_anomaly)
+        self.assertTrue(row.unexpected)
+
+    def test_unexpected_second_address_in_dns_answer(self):
+        event = ev("10.10.0.5")
+        event["answers"].append({"ip": "6.6.6.6", "ttl": 300})
+        row = detector.extract_features([event], BASE).iloc[0]
+        self.assertEqual(row.obs_ip, "6.6.6.6")
+        self.assertTrue(row.suspicious_ip)
+        self.assertTrue(row.unexpected)
+
     def test_return_to_expected_is_not_flip(self):
         df = detector.extract_features([ev("6.6.6.6", 1), ev("10.10.0.5", 2)], BASE)
         self.assertFalse(df.unexpected[1])
